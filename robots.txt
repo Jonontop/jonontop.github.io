@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jonpecar.xyz/sitemap.xml
+Sitemap: https://pecar.space/sitemap.xml

@@ -1,6 +1,6 @@
-# jonontop.github.io
+# pecar.space
 
-Personal portfolio of Jon Pečar Anželak, served by GitHub Pages at https://jonpecar.xyz.
+Personal portfolio of Jon Pečar Anželak, served by GitHub Pages at https://pecar.space.
 
 Static HTML and CSS, no build step. Open `index.html` to edit the content and `styles.css` for the design.
 
